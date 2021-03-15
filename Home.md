@@ -25,6 +25,17 @@ testLabel =
 ```
 
 
+## Constraints
+Geyser.Label constraints can be used and additional
+possible constraints (mostly for styling purposes) are:
+```
+borderStyle = command line border style (as string) for example [[border: 2px solid red;]]
+cmdBgColor = the command line background colour (as string) for example [[rgba(255,0,0,100)]] (is transparent if not set)
+hook = hooked function (see example above)
+flexible = boolean if true the label will adjust its size to the text set (false if not set)
+```
+
+
 # ScrollBox
 ScrollBox allows you to create a Geyser.VBox with which it is possible to scroll through elements.
 
