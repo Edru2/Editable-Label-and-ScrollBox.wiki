@@ -74,7 +74,7 @@ scrollCont2 = scrollCont or Adjustable.Container:new({name = "scrollCont2"})
 testScrollB2 =
   testScrollB2 or
   Adjustable.ScrollBox:new(
-    {name = "testScrollB2", x = 0, y = 0, width = "100%", height = "100%"}, scrollCont
+    {name = "testScrollB2", x = 0, y = 0, width = "100%", height = "100%"}, scrollCont2
   )
 -- fill scrollBox with editable Labels of different colours
 -- EditableTextLabel has to be installed for this to function
